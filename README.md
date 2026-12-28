@@ -2,6 +2,19 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Public data notes
+
+**4 studies · 9 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-patent-observatory)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [Which applicants appear in patent totals?](studies/ApplicantCounts/README.md) | Among 361 Chinese educational institutions active in 2025, published PCT applications were about 31.6% lower than in 2021. The decline for 19 universities on the earlier list was at least 40%. | [127](studies/ApplicantCounts/README.md#r127) · [128](studies/ApplicantCounts/README.md#r128) |
+| [Cross-border filings and national phase entries](studies/InternationalRoutes/README.md) | In 2024, direct applications outnumbered Patent Cooperation Treaty (PCT) national phase entries at the US patent office for each of the nine foreign origins in WIPO’s comparison. | [242](studies/InternationalRoutes/README.md#r242) · [243](studies/InternationalRoutes/README.md#r243) · [244](studies/InternationalRoutes/README.md#r244) |
+| [How revisions changed European patent counts](studies/OfficeRevisions/README.md) | The 2026 edition of WIPO’s World Intellectual Property Indicators implies that nine offices each had 43,218 more patents in force at the end of 2024 than the previous edition reported. The revision exceeded the 2025 net increase in eight of the nine offices. The Netherlands was the exception. | [236](studies/OfficeRevisions/README.md#r236) |
+| [Trademarks, green patents and corporate R&D](studies/InnovationTrends/README.md) | Across the same 17 national trademark offices, applicants from China filed for 57,004 more classes of goods and services than US applicants in 2025, up from a difference of 12,035 in 2024. | [227](studies/InnovationTrends/README.md#r227) · [228](studies/InnovationTrends/README.md#r228) · [250](studies/InnovationTrends/README.md#r250) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
 This collection compares how patent offices count applications, applicants and patent families. Each study includes the reporting period, source tables and limits of the comparison.
 
 ## 2020–2022 · Foreign-oriented patent families
