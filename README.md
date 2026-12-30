@@ -4,7 +4,7 @@
 
 ## Public data notes
 
-**4 studies · 9 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-patent-observatory)
+**5 studies · 14 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-patent-observatory)
 
 | Study | One reported finding | Records |
 |---|---|---|
@@ -12,6 +12,7 @@
 | [Cross-border filings and national phase entries](studies/InternationalRoutes/README.md) | In 2024, direct applications outnumbered Patent Cooperation Treaty (PCT) national phase entries at the US patent office for each of the nine foreign origins in WIPO’s comparison. | [242](studies/InternationalRoutes/README.md#r242) · [243](studies/InternationalRoutes/README.md#r243) · [244](studies/InternationalRoutes/README.md#r244) |
 | [How revisions changed European patent counts](studies/OfficeRevisions/README.md) | The 2026 edition of WIPO’s World Intellectual Property Indicators implies that nine offices each had 43,218 more patents in force at the end of 2024 than the previous edition reported. The revision exceeded the 2025 net increase in eight of the nine offices. The Netherlands was the exception. | [236](studies/OfficeRevisions/README.md#r236) |
 | [Trademarks, green patents and corporate R&D](studies/InnovationTrends/README.md) | Across the same 17 national trademark offices, applicants from China filed for 57,004 more classes of goods and services than US applicants in 2025, up from a difference of 12,035 in 2024. | [227](studies/InnovationTrends/README.md#r227) · [228](studies/InnovationTrends/README.md#r228) · [250](studies/InnovationTrends/README.md#r250) |
+| [R&D intensity, researchers and patent geography in Europe](studies/EuropeanRDAndPatents/README.md) | In 2025, overall EU R&D intensity (2.23% e) stayed slightly above 2019, while business R&D fell back to pre-COVID levels (1.47% e), dragged down by Germany, Ireland (-21.7% per capita plus a GDP surge), and Italy; over 90% of the gap vs the US, Japan, South Korea, and China is in business R&D. | [285](studies/EuropeanRDAndPatents/README.md#r285) · [457](studies/EuropeanRDAndPatents/README.md#r457) · [491](studies/EuropeanRDAndPatents/README.md#r491) · [514](studies/EuropeanRDAndPatents/README.md#r514) · [567](studies/EuropeanRDAndPatents/README.md#r567) |
 
 Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
 
